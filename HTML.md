@@ -115,8 +115,6 @@ div 태그를 사용하여 각각의 블록(공간)을 알맞게 배치하고 CS
 </html>
 ```
 
-```
-
 결과
 
 ![image](https://user-images.githubusercontent.com/112923172/225210946-6a6d7d4a-1587-4aa5-bf01-5e04d91b6626.png)
